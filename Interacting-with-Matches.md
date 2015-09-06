@@ -9,7 +9,6 @@ All of the models are namespaced in `Reflex\Database\Models`, such as `Reflex\Da
 Eloquent includes [Relationships](http://laravel.com/docs/5.1/eloquent-relationships) so you can retrieve attributes of the match. Some of these include;
 
 ```php
-
 $match = Match::find(25);
 
 /**
@@ -32,7 +31,6 @@ $teamB = $match->teamB;
  * Retrieve the current map attached to the match
  */
 $map = $match->map;
-
 ```
 
 ## Getting connect strings
@@ -40,11 +38,9 @@ $map = $match->map;
 We have provided attributes to get connect strings, as shown below:
 
 ```php
-
 echo $match->connect; // Returns 'connect {ip};; password {password}'
 
 echo $match->gotv_connect; // Returns 'connect {gotv_ip}'
-
 ```
 
 ## Sending commands to the node.js server
@@ -52,7 +48,6 @@ echo $match->gotv_connect; // Returns 'connect {gotv_ip}'
 We have created several functions in the match model so you can send to the node.js server. They are shown below:
 
 ```php
-
 $match = Match::find(25);
 
 /**
@@ -110,7 +105,6 @@ $match->toggleStreamerReady();
 If you want to run custom eBot commands, we have made a class so you can:
 
 ```php
-
 use Reflex\Socket\Socket;
 
 $match = Match::find(25);
@@ -118,5 +112,4 @@ $eBotIP = '';
 $extra = '';
 
 Socket::send('command', $match, $eBotIP, $extra);
-
 ```
