@@ -111,5 +111,5 @@ $match = Match::find(25);
 $eBotIP = '';
 $extra = '';
 
-Socket::send('command', $match, $eBotIP, $extra);
+Socket::send('command', $match, $extra);
 ```
